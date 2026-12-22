@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSMOS | Introduction to Astronomy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">✦ COSMOS</div>
+    <nav id="menu">
+        <a href="#home">Home</a>
+        <a href="#planets">Planets</a>
+        <a href="#table-section">Table</a>
+        <a href="#media">Video &amp; Audio</a>
+        <a href="#analysis">Analysis &amp; Facts</a>
+        <a href="#ai-section">Chatbot &amp; NASA</a>
+        <a href="#about">About</a>
+    </nav>
+    <button id="music-btn" class="music-btn" type="button">🎵 Music: Off</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">INTRODUCTION TO ASTRONOMY</p>
+        <h1>Explore the<br><span>Universe</span></h1>
+        <p>
+            Discover planets, stars and galaxies.
+            A simple guide to our Solar System and space exploration.
+        </p>
+        <a href="#planets" class="button">Explore Planets →</a>
+    </div>
+</section>
+
+<section class="planets" id="planets">
+    <p class="subtitle">OUR SOLAR SYSTEM</p>
+    <h2>Meet the Planets</h2>
+
+    <div class="planet-grid">
+        <div class="planet-card">
+            <img src="mercury.PNG" alt="Mercury">
+            <h3>Mercury</h3>
+            <p>The smallest planet and closest to the Sun.</p>
+            <button type="button" class="button learn-btn" data-planet="Mercury">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="venus.PNG" alt="Venus">
+            <h3>Venus</h3>
+            <p>The hottest planet in our Solar System.</p>
+            <button type="button" class="button learn-btn" data-planet="Venus">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="earth.PNG" alt="Earth">
+            <h3>Earth</h3>
+            <p>Our home planet, full of life and water.</p>
+            <button type="button" class="button learn-btn" data-planet="Earth">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="mars.PNG" alt="Mars">
+            <h3>Mars</h3>
+            <p>Known as the Red Planet.</p>
+            <button type="button" class="button learn-btn" data-planet="Mars">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="jupiter.PNG" alt="Jupiter">
+            <h3>Jupiter</h3>
+            <p>The largest planet in the Solar System.</p>
+            <button type="button" class="button learn-btn" data-planet="Jupiter">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="saturn.PNG" alt="Saturn">
+            <h3>Saturn</h3>
+            <p>Famous for its beautiful rings.</p>
+            <button type="button" class="button learn-btn" data-planet="Saturn">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="uranus.PNG" alt="Uranus">
+            <h3>Uranus</h3>
+            <p>An ice giant that rotates on its side.</p>
+            <button type="button" class="button learn-btn" data-planet="Uranus">Learn More</button>
+        </div>
+
+        <div class="planet-card">
+            <img src="neptune.PNG" alt="Neptune">
+            <h3>Neptune</h3>
+            <p>A distant planet with powerful winds.</p>
+            <button type="button" class="button learn-btn" data-planet="Neptune">Learn More</button>
+        </div>
+    </div>
+</section>
+
+<div id="planet-modal" class="modal">
+    <div class="modal-content">
+        <span id="close-modal" class="close-btn">&times;</span>
+        <h3 id="modal-title">Planet Name</h3>
+        <p id="modal-text">Planet full description...</p>
+    </div>
+</div>
+
+<section class="table-section" id="table-section">
+    <p class="subtitle">PLANETARY DATA</p>
+    <h2>Planets Table</h2>
+
+    <div class="controls">
+        <input type="text" id="search-input" placeholder="Search planet...">
+        <select id="type-filter">
+            <option value="all">All types</option>
+            <option value="Terrestrial">Terrestrial</option>
+            <option value="Gas Giant">Gas Giant</option>
+            <option value="Ice Giant">Ice Giant</option>
+        </select>
+        <select id="sort-select">
+            <option value="order">Sort: Distance from Sun</option>
+            <option value="temp-desc">Sort: Temperature (Hottest first)</option>
+            <option value="temp-asc">Sort: Temperature (Coldest first)</option>
+            <option value="name">Sort: Name (A–Z)</option>
+        </select>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Planet</th>
+                    <th>Type</th>
+                    <th>Avg. Temp</th>
+                    <th>Day Length (h)</th>
+                    <th>Distance from Sun</th>
+                </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+        </table>
+    </div>
+</section>
+
+<section class="media-section" id="media">
+    <p class="subtitle">VIDEO &amp; SOUND</p>
+    <h2>Discover &amp; Listen to the Universe</h2>
+
+    <video controls>
+        <source src="space.MP4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <div class="box video-desc">
+        <h3>How Did Our Solar System Form?</h3>
+        <p>
+            Have you ever wondered how the Sun, Earth, and the other planets came into existence?
+            Our Solar System began forming about 4.6 billion years ago from a huge cloud of gas and
+            dust in space. Over time, gravity caused this cloud to collapse and rotate, creating the
+            young Sun at its center and a disk of material around it.
+        </p>
+        <p>
+            Through countless collisions and the gradual accumulation of matter, small particles became
+            larger bodies, eventually forming the planets, moons, asteroids, and other objects we know today.
+        </p>
+        <p>
+            In this video, we invite you to travel back in time and discover the fascinating process
+            that shaped our Solar System. Explore how a cloud of cosmic material transformed into a
+            planetary system and how the eight planets developed into the unique worlds that surround our Sun.
+        </p>
+        <p><strong>Watch the video and discover the story behind our cosmic home.</strong></p>
+    </div>
+
+    <div>
+        <audio id="bg-audio" controls loop>
+            <source src="sound.mp3.mpeg" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </div>
+</section>
+
+<section class="analysis-section" id="analysis">
+    <p class="subtitle">ANALYTICAL TEXT</p>
+    <h2>The Solar System: A Story of Formation, Diversity, and Balance</h2>
+
+    <div class="box">
+        <p>
+            The Solar System is more than a collection of planets moving around the Sun. It is a system
+            that includes the Sun, eight planets, their moons, dwarf planets, asteroids, and comets.
+            Although these objects differ in size, composition, and conditions, they share a common origin.
+            Studying the Solar System helps scientists understand how planetary systems form, how their
+            objects interact, and how our cosmic environment developed over time.
+        </p>
+        <p>
+            Our Solar System formed approximately 4.6 billion years ago from a large cloud of gas and dust.
+            According to NASA, gravity caused the cloud to collapse, forming a rotating disk of material
+            known as the solar nebula. Most of the material gathered in the center, where the Sun eventually
+            formed. The remaining matter began to collide and combine into larger objects. Over time, this
+            process, known as accretion, led to the formation of planets, moons, and smaller celestial bodies.
+        </p>
+        <p>
+            The conditions within this early disk played an important role in shaping the planets. The region
+            close to the young Sun was too hot for many icy and gaseous materials to remain solid. As a result,
+            rocky planets formed in the inner Solar System. Farther away, where temperatures were lower, more
+            icy and gaseous material could collect. This helped create the giant planets, which have different
+            compositions and structures from the rocky worlds closer to the Sun. The differences between the
+            planets therefore reflect the conditions in which they formed.
+        </p>
+        <p>
+            Another important feature of the Solar System is the variety of objects that exist beyond the eight
+            planets. Moons orbit planets, while asteroids and comets preserve material left over from the early
+            stages of the system’s development. NASA explains that studying these smaller objects can provide
+            clues about the Solar System’s formation and history. They are not simply distant objects; they also
+            help scientists investigate how the planetary system developed into its present structure.
+        </p>
+        <p>
+            The Solar System is also part of a much larger environment. It is located within the Milky Way
+            galaxy and moves through space as part of this galactic system. Its planets follow regular orbits
+            around the Sun, while the Sun itself travels around the center of the galaxy. These movements
+            demonstrate that the Solar System is not isolated but belongs to a larger structure in the universe.
+        </p>
+        <p>
+            <strong>In conclusion</strong>, the Solar System demonstrates how a common beginning can lead to a
+            variety of celestial objects. Its formation was shaped by gravity, temperature, collisions, and the
+            distribution of material in the early solar nebula. By studying planets, moons, asteroids, and comets,
+            scientists can reconstruct parts of this history and improve their understanding of how planetary
+            systems develop. Exploring our Solar System is therefore not only a way to learn about individual
+            worlds, but also an opportunity to understand the processes that shaped our cosmic neighborhood.
+        </p>
+    </div>
+
+    <h3 class="small-title">Interesting Facts</h3>
+    <div id="facts-list" class="facts-grid"></div>
+</section>
+
+<section class="ai-section" id="ai-section">
+    <h2>chatbot window (NASA)</h2>
+
+    <div class="dual-chat-grid">
+        <div class="box dual-box">
+            <h3>AstroBot AI</h3>
+            <p class="dual-hint">Ask a question and get an answer right here.</p>
+
+            <div id="chat-box" class="chat-box">
+                <div class="bot-msg">
+                    Hello, space explorer! My name is AstroBot. Ask me anything about space, planets, stars, and the universe.
+                </div>
+            </div>
+
+            <div id="quick-questions" class="quick-questions"></div>
+
+            <form id="chat-form" class="chat-form">
+                <input type="text" id="chat-input" placeholder="Ask AstroBot a question..." required>
+                <button type="submit" class="button">Ask AI</button>
+            </form>
+        </div>
+
+        <div class="box dual-box">
+            <h3>NASA Agent Router</h3>
+            <p class="dual-hint">Ask any space topic to open official NASA pages and images.</p>
+
+            <div id="nasa-chat-box" class="chat-box">
+                <div class="bot-msg">
+                    Ask any question (Artemis, James Webb, Europa, black holes, or any planet) and I will route you to official NASA pages and image archives.
+                </div>
+            </div>
+
+            <div id="nasa-quick-topics" class="quick-questions"></div>
+
+            <form id="nasa-chat-form" class="chat-form">
+                <input type="text" id="nasa-chat-input" placeholder="Ask any NASA question..." required>
+                <button type="submit" class="button nasa-btn">Route NASA ↗</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <p class="subtitle">ABOUT OUR PROJECT</p>
+    <h2>A Small Guide to a Huge Universe</h2>
+    <p>
+        This educational project introduces astronomy,
+        the Solar System and the fascinating world of space.
+        It helps students understand planets and discover
+        why space exploration matters to life on Earth.
+    </p>
+
+    <div class="box about-details">
+        <p><strong>Created by:</strong> Tansholpan Khavdalgazy and Shevchenko Milana Alexandrovna</p>
+        <p><strong>Course:</strong> Information and Communication Technology (ICT)</p>
+        <p><strong>Institution:</strong> Narxoz University, School of Social and Applied Sciences</p>
+        <p><strong>Degree Program:</strong> Tourism and Hospitality</p>
+        <p><strong>Email:</strong>
+            <a href="mailto:milana.shevchenko@narxoz.kz">milana.shevchenko@narxoz.kz</a> |
+            <a href="mailto:tansholpan.khavdalgazy@narxoz.kz">tansholpan.khavdalgazy@narxoz.kz</a>
+        </p>
+        <p>© 2026</p>
+    </div>
+</section>
+
+<footer>
+    <a href="#home" class="button back-top-btn">↑ Back to the top</a>
+    <p>✦ COSMOS © 2026 | Narxoz University, School of Social and Applied Sciences</p>
+    <p>Created by: Tansholpan Khavdalgazy and Shevchenko Milana Alexandrovna</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
